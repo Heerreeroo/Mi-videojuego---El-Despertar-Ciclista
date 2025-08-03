@@ -1,24 +1,25 @@
 {
     "logbook": [
         {
-            "date": "2024-04-01",
+            "date": "2025-07-23",
             "mission": "La Rutina del Héroe",
-            "time": "01:25",
+            "time": "01:17",
             "distance": 29.78,
-            "elevation": 150,
+            "elevation": 263,
             "xpGained": 180,
-            "experience": "Hoy la bici se sintió pesada, pero mantuve un ritmo constante. Me concentré en la respiración en las subidas.",
-            "learning": "Me di cuenta de que mi mente se distrae fácilmente, pero puedo entrenarla para volver al presente y enfocarme en la tarea."
+            "experience": "Pinchazo y a reparar manchandome las manos",
+            "learning": "Me di cuenta que tengo que aprender más sobre mecanica de bicis jeje"
         },
         {
-            "date": "2024-04-03",
+            "date": "2025-07-24",
             "mission": "Misión de Supervivencia",
-            "time": "01:40",
-            "distance": 35.10,
-            "elevation": 200,
+            "time": "01:19",
+            "distance": 30.56,
+            "elevation": 223,
             "xpGained": 220,
-            "experience": "Salida bajo un sol abrasador. Me sentí fuerte al superar el cansancio inicial. Bebí más agua de lo habitual.",
-            "learning": "La hidratación es clave. Además, entendí que los días difíciles son los que más me enseñan sobre mi propia resistencia."
+            "experience": "Charla enriquecedora con un abuelo y su nieto mientras andabamos en bici (Gustavo e Ignacio)",
+            "learning": "Soy muy amarillo y me motivan y me ayudan mucho estas charlas e interacciones con personas, siendo además desconocidas"
         }
     ]
 }
+
