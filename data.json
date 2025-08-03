@@ -1,0 +1,24 @@
+{
+    "logbook": [
+        {
+            "date": "2024-04-01",
+            "mission": "La Rutina del Héroe",
+            "time": "01:25",
+            "distance": 29.78,
+            "elevation": 150,
+            "xpGained": 180,
+            "experience": "Hoy la bici se sintió pesada, pero mantuve un ritmo constante. Me concentré en la respiración en las subidas.",
+            "learning": "Me di cuenta de que mi mente se distrae fácilmente, pero puedo entrenarla para volver al presente y enfocarme en la tarea."
+        },
+        {
+            "date": "2024-04-03",
+            "mission": "Misión de Supervivencia",
+            "time": "01:40",
+            "distance": 35.10,
+            "elevation": 200,
+            "xpGained": 220,
+            "experience": "Salida bajo un sol abrasador. Me sentí fuerte al superar el cansancio inicial. Bebí más agua de lo habitual.",
+            "learning": "La hidratación es clave. Además, entendí que los días difíciles son los que más me enseñan sobre mi propia resistencia."
+        }
+    ]
+}
